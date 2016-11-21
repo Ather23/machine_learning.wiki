@@ -24,15 +24,15 @@ def init_spark_context():
     return sc
 ```
 
-** ## kmeans_config.json**
+##**kmeans_config.json**
 ```python
 
 {
   "data" : {
-    "file_path": "/Users/ather/spark_env/data_files/custom_segments/snuggle_customer_cluster_final.csv"
+    "file_path": "/path/to/data source"
   },
 
-  "model_path" : "/Users/ather/spark_env/data_files/custom_segments/model"
+  "model_path" : "/path/to/kmeans model"
 }
 ```
 
