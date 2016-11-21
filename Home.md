@@ -36,7 +36,7 @@ def init_spark_context():
 }
 ```
 
-## **Use the following command to run flask on top of spark. Make sure to adust the path to rest_app.py **
+##**Use the following command to run flask on top of spark. Make sure to adust the path to rest_app.py **
 ```
 ./spark-submit --master local[*] --total-executor-cores 4 --executor-memory 6g /path/to/rest_app.py
 ```
